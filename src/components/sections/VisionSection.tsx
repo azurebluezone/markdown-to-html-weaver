@@ -1,6 +1,6 @@
 import React from "react";
-import SectionCard from "./SectionCard";
-import AlertBox from "./AlertBox";
+import SectionCard from "../SectionCard";
+import AlertBox from "../AlertBox";
 
 const VisionSection: React.FC = () => {
   return (

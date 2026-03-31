@@ -1,16 +1,32 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import React from "react";
+import HeroHeader from "@/components/HeroHeader";
+import VisionSection from "@/components/sections/VisionSection";
+import ProjectStructureSection from "@/components/sections/ProjectStructureSection";
+import IdentitySection from "@/components/sections/IdentitySection";
+import AgentPersonaSection from "@/components/sections/AgentPersonaSection";
+import EthicalFrameworkSection from "@/components/sections/EthicalFrameworkSection";
+import DatabaseAdminSection from "@/components/sections/DatabaseAdminSection";
+import McpTransportSection from "@/components/sections/McpTransportSection";
+import DocFooter from "@/components/DocFooter";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
+const Index: React.FC = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
+    <div className="min-h-screen" style={{ background: "var(--gradient-brand)" }}>
+      <div className="max-w-[1400px] mx-auto p-4 md:p-6">
+        <div className="bg-background/[0.98] rounded-2xl p-4 md:p-8 shadow-[var(--shadow-hero)]">
+          <HeroHeader />
+          <VisionSection />
+          <ProjectStructureSection />
+          <IdentitySection />
+          <AgentPersonaSection />
+          <EthicalFrameworkSection />
+          <DatabaseAdminSection />
+          <McpTransportSection />
+          <DocFooter />
+        </div>
+      </div>
     </div>
   );
 };
-
-const Index = PlaceholderIndex;
 
 export default Index;

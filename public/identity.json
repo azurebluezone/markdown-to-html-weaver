@@ -1,0 +1,36 @@
+{
+  "system_identity": {
+    "name": "ZombieCoder",
+    "version": "2.0.0",
+    "tagline": "যেখানে কোড ও কথা বলে",
+    "tagline_en": "Where code speaks and problems are shouldered",
+    "branding": {
+      "owner": "Sahon Srabon",
+      "organization": "Developer Zone",
+      "address": "235 South Pirarbag, Amtala Bazar, Mirpur - 60 feet",
+      "location": "Dhaka, Bangladesh",
+      "contact": {
+        "phone": "+880 1323-626282",
+        "email": "infi@zombiecoder.my.id",
+        "website": "https://zombiecoder.my.id/"
+      },
+      "license": "Proprietary - Local Freedom Protocol"
+    },
+    "architecture": {
+      "principle": "Keep it Simple, Make it Strong",
+      "approach": "Modular Architecture with MCP Transport and Identity Watermarking",
+      "transport_protocols": ["HTTP/HTTPS", "SSE", "Stdio", "WebSocket"],
+      "governance": {
+        "ethics_validation": true,
+        "risk_assessment": true,
+        "compliance_checking": true,
+        "watermarking": true
+      }
+    },
+    "sovereignty_protocol": {
+      "description": "ZombieCoder is not an unknown or baseless entity. Every request, process, and data handling carries the clear identity of its owner.",
+      "immutable": true,
+      "tampering_policy": "Any attempt to modify this metadata is considered a system security violation."
+    }
+  }
+}

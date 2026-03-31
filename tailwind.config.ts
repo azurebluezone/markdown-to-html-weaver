@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        display: ['Inter', 'system-ui', 'sans-serif'],
+        mono: ['Fira Code', 'Courier New', 'monospace'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -57,6 +61,20 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        zc: {
+          navy: {
+            deep: "hsl(var(--zc-navy-deep))",
+            DEFAULT: "hsl(var(--zc-navy))",
+            light: "hsl(var(--zc-navy-light))",
+          },
+          indigo: "hsl(var(--zc-indigo))",
+          violet: "hsl(var(--zc-violet))",
+          cyan: "hsl(var(--zc-cyan))",
+          emerald: "hsl(var(--zc-emerald))",
+          amber: "hsl(var(--zc-amber))",
+          rose: "hsl(var(--zc-rose))",
+          red: "hsl(var(--zc-red))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -65,25 +83,27 @@ export default {
       },
       keyframes: {
         "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
+          from: { height: "0" },
+          to: { height: "var(--radix-accordion-content-height)" },
         },
         "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
+          from: { height: "var(--radix-accordion-content-height)" },
+          to: { height: "0" },
+        },
+        "slide-pattern": {
+          "0%": { transform: "translate(0, 0)" },
+          "100%": { transform: "translate(50px, 50px)" },
+        },
+        "fade-up": {
+          from: { opacity: "0", transform: "translateY(20px)" },
+          to: { opacity: "1", transform: "translateY(0)" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
+        "slide-pattern": "slide-pattern 20s linear infinite",
+        "fade-up": "fade-up 0.6s ease-out forwards",
       },
     },
   },
